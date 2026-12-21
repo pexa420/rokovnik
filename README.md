@@ -29,7 +29,7 @@ Planer ispita i kolokvijuma. Samo ukucaš rečenicu, npr. „29. decembar kolokv
 **Iz izvornog koda** (kompajler je već u Windowsu):
 
 ```powershell
-git clone <adresa ovog repoa>
+git clone https://github.com/pexa420/rokovnik.git
 cd rokovnik
 powershell -ExecutionPolicy Bypass -File napravi.ps1
 ```
